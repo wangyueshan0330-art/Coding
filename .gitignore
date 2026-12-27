@@ -31,3 +31,11 @@
 *.out
 *.app
 .vscode/
+
+# Local builds and ESP32 settings
+build/
+.pio/
+*.elf
+*.bin
+arduino_secrets.h
+.env
